@@ -1,0 +1,16 @@
+{
+    "codeVersion": "0.9.1",
+    "inputValues": {
+        "%outputs%": "/home/datek/Bureau/M1/IHM/project/project/build/generated/project/main/src/compose/resources/collectors",
+        "makeAccessorsPublic": "false",
+        "packageName": "\"project.generated.resources\"",
+        "shouldGenerateCode": "false",
+        "useActualModifier": "false"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": []
+}

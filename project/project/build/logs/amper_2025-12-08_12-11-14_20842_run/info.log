@@ -1,0 +1,7 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:04.170 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:12.155 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:111:38 Unresolved reference 'graphicsLayer'.
+00:12.157 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:112:41 Unresolved reference 'scaleX'.
+00:12.158 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:113:41 Unresolved reference 'scaleY'.

@@ -1,0 +1,4 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:04.365 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...

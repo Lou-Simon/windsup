@@ -1,0 +1,9 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:02.811 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:10.683 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:461:17 None of the following candidates is applicable:
+fun Icon(bitmap: ImageBitmap, contentDescription: String?, modifier: Modifier = ..., tint: Color = ...): Unit
+fun Icon(painter: Painter, tint: ColorProducer?, contentDescription: String?, modifier: Modifier = ...): Unit
+fun Icon(painter: Painter, contentDescription: String?, modifier: Modifier = ..., tint: Color = ...): Unit
+fun Icon(imageVector: ImageVector, contentDescription: String?, modifier: Modifier = ..., tint: Color = ...): Unit

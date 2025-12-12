@@ -1,0 +1,11 @@
+product: jvm/app
+
+settings:
+  compose:
+    enabled: true
+
+dependencies:
+  - org.jetbrains.compose.foundation:foundation:1.7.1: exported
+  - org.jetbrains.compose.material3:material3:1.7.1: exported
+  - org.jetbrains.compose.material:material-icons-extended:1.7.1: exported
+  - org.jetbrains.skiko:skiko-awt-runtime-linux-x64:0.8.18: exported

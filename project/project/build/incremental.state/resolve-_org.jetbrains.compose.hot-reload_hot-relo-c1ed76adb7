@@ -1,0 +1,28 @@
+{
+    "codeVersion": "0.9.1",
+    "inputValues": {},
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-agent/1.0.0-rc01/hot-reload-agent-1.0.0-rc01-standalone.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-runtime-jvm/1.0.0-rc01/hot-reload-runtime-jvm-1.0.0-rc01.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.1.21/kotlin-stdlib-2.1.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-devtools-api/1.0.0-rc01/hot-reload-devtools-api-1.0.0-rc01.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-core/1.0.0-rc01/hot-reload-core-1.0.0-rc01.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-orchestration/1.0.0-rc01/hot-reload-orchestration-1.0.0-rc01.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-annotations-jvm/1.0.0-rc01/hot-reload-annotations-jvm-1.0.0-rc01.jar"
+    ],
+    "outputFilesState": {
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/annotations/13.0/annotations-13.0.jar": "size 17536 mtime 2025-12-05T09:34:55.744963616Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-agent/1.0.0-rc01/hot-reload-agent-1.0.0-rc01-standalone.jar": "size 2155881 mtime 2025-12-05T09:34:56.996976842Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-annotations-jvm/1.0.0-rc01/hot-reload-annotations-jvm-1.0.0-rc01.jar": "size 3785 mtime 2025-12-05T09:34:55.244958663Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-core/1.0.0-rc01/hot-reload-core-1.0.0-rc01.jar": "size 393091 mtime 2025-12-05T09:34:55.876964924Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-devtools-api/1.0.0-rc01/hot-reload-devtools-api-1.0.0-rc01.jar": "size 53107 mtime 2025-12-05T09:34:55.476960961Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-orchestration/1.0.0-rc01/hot-reload-orchestration-1.0.0-rc01.jar": "size 385769 mtime 2025-12-05T09:34:55.764963814Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/compose/hot-reload/hot-reload-runtime-jvm/1.0.0-rc01/hot-reload-runtime-jvm-1.0.0-rc01.jar": "size 157833 mtime 2025-12-05T09:34:55.308959296Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.1.21/kotlin-stdlib-2.1.21.jar": "size 1724058 mtime 2025-12-05T09:34:56.860975382Z mode 509 owner datek group datek"
+    },
+    "excludedOutputFiles": []
+}

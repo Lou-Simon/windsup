@@ -1,0 +1,6 @@
+JetBrains Amper version 0.9.0 (4d1fcd0, 2025-11-24)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:02.613 INFO  :project:compileJvm       Downloader                Downloading https://corretto.aws/downloads/resources/21.0.1.12.1/amazon-corretto-21.0.1.12.1-linux-x64.tar.gz to /home/datek/.cache/JetBrains/Amper/download.cache/b1fa834a91-amazon-corretto-21.0.1.12.1-linux-x64.tar.gz
+00:30.299 INFO  :project:hotRunJvm        Downloader                Downloading https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-21.0.5-linux-x64-b631.30.tar.gz to /home/datek/.cache/JetBrains/Amper/download.cache/cd0243a09a-jbr_jcef-21.0.5-linux-x64-b631.30.tar.gz
+01:05.974 INFO  :project:hotRunJvm        AbstractJvmRunTask        Process exited with exit code 0

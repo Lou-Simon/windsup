@@ -1,0 +1,6 @@
+JetBrains Amper version 0.9.0 (4d1fcd0, 2025-11-24)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:03.779 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:10.944 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Screen.kt:113:39 Unresolved reference 'EcranReglages'.
+00:10.946 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Screen.kt:115:42 Cannot infer type for value parameter 'newId'. Specify it explicitly.

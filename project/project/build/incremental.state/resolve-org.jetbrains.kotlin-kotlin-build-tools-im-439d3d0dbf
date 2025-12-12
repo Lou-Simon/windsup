@@ -1,0 +1,42 @@
+{
+    "codeVersion": "0.9.1",
+    "inputValues": {},
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-build-tools-impl/2.2.21/kotlin-build-tools-impl-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-build-tools-api/2.2.21/kotlin-build-tools-api-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.2.21/kotlin-compiler-embeddable-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-compiler-runner/2.2.21/kotlin-compiler-runner-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.2.21/kotlin-scripting-compiler-embeddable-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.2.21/kotlin-scripting-compiler-impl-embeddable-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-script-runtime/2.2.21/kotlin-script-runtime-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.2.21/kotlin-daemon-embeddable-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-daemon-client/2.2.21/kotlin-daemon-client-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-common/2.2.21/kotlin-scripting-common-2.2.21.jar",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-jvm/2.2.21/kotlin-scripting-jvm-2.2.21.jar"
+    ],
+    "outputFilesState": {
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar": "size 29371 mtime 2025-11-28T10:11:30.719905902Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-build-tools-api/2.2.21/kotlin-build-tools-api-2.2.21.jar": "size 45041 mtime 2025-11-28T10:49:55.256003028Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-build-tools-impl/2.2.21/kotlin-build-tools-impl-2.2.21.jar": "size 59478 mtime 2025-11-28T10:49:55.308003029Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.2.21/kotlin-compiler-embeddable-2.2.21.jar": "size 56908512 mtime 2025-11-28T10:50:24.264003303Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-compiler-runner/2.2.21/kotlin-compiler-runner-2.2.21.jar": "size 19826 mtime 2025-11-28T10:49:55.176003028Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-daemon-client/2.2.21/kotlin-daemon-client-2.2.21.jar": "size 243195 mtime 2025-11-28T10:49:55.884003034Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.2.21/kotlin-daemon-embeddable-2.2.21.jar": "size 347987 mtime 2025-11-28T10:49:59.524003069Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar": "size 3038560 mtime 2025-11-28T10:49:58.62000306Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-script-runtime/2.2.21/kotlin-script-runtime-2.2.21.jar": "size 44769 mtime 2025-11-28T10:49:55.292003029Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-common/2.2.21/kotlin-scripting-common-2.2.21.jar": "size 198530 mtime 2025-11-28T10:49:55.904003034Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.2.21/kotlin-scripting-compiler-embeddable-2.2.21.jar": "size 587162 mtime 2025-11-28T10:49:56.412003039Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.2.21/kotlin-scripting-compiler-impl-embeddable-2.2.21.jar": "size 230094 mtime 2025-11-28T10:49:55.792003033Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-scripting-jvm/2.2.21/kotlin-scripting-jvm-2.2.21.jar": "size 149319 mtime 2025-11-28T10:49:55.952003035Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar": "size 1761445 mtime 2025-11-28T10:15:11.243907987Z mode 509 owner datek group datek",
+        "/home/datek/.cache/JetBrains/Amper/.m2.cache/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar": "size 1548360 mtime 2025-11-28T10:11:31.199905906Z mode 509 owner datek group datek"
+    },
+    "excludedOutputFiles": []
+}

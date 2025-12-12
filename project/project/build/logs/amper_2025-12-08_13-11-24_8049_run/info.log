@@ -1,0 +1,6 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:03.491 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:10.640 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:155:32 Argument type mismatch: actual type is 'Alignment', but 'Alignment.Horizontal' was expected.
+00:10.642 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:189:1 Syntax error: Expecting a top level declaration.

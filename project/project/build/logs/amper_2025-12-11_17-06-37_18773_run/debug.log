@@ -1,0 +1,41 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:04.201 DEBUG :project:resolveDependenciesJvm ResolveExternalDependenciesTask resolve dependencies project -- main -- org.jetbrains.compose.foundation:foundation:1.7.1 org.jetbrains.compose.material3:material3:1.7.1 org.jetbrains.compose.material:material-icons-extended:1.7.1 org.jetbrains.compose.runtime:runtime:1.8.2 org.jetbrains.kotlin:kotlin-stdlib:2.2.21 org.jetbrains.skiko:skiko-awt-runtime-linux-x64:0.8.18 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:04.246 DEBUG :generated/project/main/src/compose/resources/commonResClass IncrementalCache          [inc] up-to-date according to state file at '/home/datek/Bureau/M1/IHM/project/project/build/incremental.state/_generated_project_main_src_compose_resources_comm-452409ac71' in 33.896849ms
+00:04.246 DEBUG :artifacts/PreparedComposeResourcesDirArtifact/projectmain IncrementalCache          [inc] up-to-date according to state file at '/home/datek/Bureau/M1/IHM/project/project/build/incremental.state/_artifacts_PreparedComposeResourcesDirArtifact_pro-1dae824c2e' in 33.935012ms
+00:04.248 DEBUG :generated/project/main/src/compose/resources/commonResClass IncrementalCache          [inc] ':generated/project/main/src/compose/resources/commonResClass' is up-to-date
+00:04.248 DEBUG :artifacts/PreparedComposeResourcesDirArtifact/projectmain IncrementalCache          [inc] ':artifacts/PreparedComposeResourcesDirArtifact/projectmain' is up-to-date
+00:04.274 DEBUG :project:resolveDependenciesJvm IncrementalCache          [inc] up-to-date according to state file at '/home/datek/Bureau/M1/IHM/project/project/build/incremental.state/_project_resolveDependenciesJvm-9c15a34b41' in 62.725842ms
+00:04.275 DEBUG :project:resolveDependenciesJvm IncrementalCache          [inc] ':project:resolveDependenciesJvm' is up-to-date
+00:04.276 DEBUG :generated/project/main/src/compose/resources/accessors IncrementalCache          [inc] up-to-date according to state file at '/home/datek/Bureau/M1/IHM/project/project/build/incremental.state/_generated_project_main_src_compose_resources_acce-d6039b96e6' in 693.747us
+00:04.276 DEBUG :generated/project/main/src/compose/resources/accessors IncrementalCache          [inc] ':generated/project/main/src/compose/resources/accessors' is up-to-date
+00:04.279 DEBUG :project:prepareComposeResourcesForJvmMain IncrementalCache          [inc] up-to-date according to state file at '/home/datek/Bureau/M1/IHM/project/project/build/incremental.state/_project_prepareComposeResourcesForJvmMain-c992da69db' in 431.669us
+00:04.279 DEBUG :project:prepareComposeResourcesForJvmMain IncrementalCache          [inc] ':project:prepareComposeResourcesForJvmMain' is up-to-date
+00:04.280 DEBUG :generated/project/main/src/compose/resources/collectors IncrementalCache          [inc] up-to-date according to state file at '/home/datek/Bureau/M1/IHM/project/project/build/incremental.state/_generated_project_main_src_compose_resources_coll-95d6494359' in 487.071us
+00:04.280 DEBUG :generated/project/main/src/compose/resources/collectors IncrementalCache          [inc] ':generated/project/main/src/compose/resources/collectors' is up-to-date
+00:04.284 DEBUG :project:resolveDependenciesJvm ResolveExternalDependenciesTask resolve dependencies project -- main -- org.jetbrains.compose.foundation:foundation:1.7.1 org.jetbrains.compose.material3:material3:1.7.1 org.jetbrains.compose.material:material-icons-extended:1.7.1 org.jetbrains.compose.runtime:runtime:1.8.2 org.jetbrains.kotlin:kotlin-stdlib:2.2.21 org.jetbrains.skiko:skiko-awt-runtime-linux-x64:0.8.18 -- resolvePlatform=JVM nativeTarget=null
+wasmTarget=null
+https://repo1.maven.org/maven2 https://maven.google.com https://maven.pkg.jetbrains.space/public/p/compose/dev resolved to:
+  .m2.cache/org/jetbrains/skiko/skiko-awt-runtime-linux-x64/0.8.18/skiko-awt-runtime-linux-x64-0.8.18.jar
+  .m2.cache/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar
+  .m2.cache/org/jetbrains/compose/foundation/foundation-desktop/1.7.1/foundation-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/material3/material3-desktop/1.7.1/material3-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/material/material-icons-extended-desktop/1.7.1/material-icons-extended-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/skiko/skiko-awt/0.8.18/skiko-awt-0.8.18.jar
+  .m2.cache/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar
+  .m2.cache/org/jetbrains/compose/runtime/runtime-desktop/1.8.2/runtime-desktop-1.8.2.jar
+  .m2.cache/org/jetbrains/compose/animation/animation-desktop/1.7.1/animation-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/ui/ui-desktop/1.7.1/ui-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/material/material-icons-core-desktop/1.7.1/material-icons-core-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/material/material-ripple-desktop/1.7.1/material-ripple-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/ui/ui-graphics-desktop/1.7.1/ui-graphics-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/ui/ui-text-desktop/1.7.1/ui-text-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar
+  .m2.cache/org/jetbrains/compose/animation/animation-core-desktop/1.7.1/animation-core-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/foundation/foundation-layout-desktop/1.7.1/foundation-layout-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/ui/ui-geometry-desktop/1.7.1/ui-geometry-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/runtime/runtime-saveable-desktop/1.7.1/runtime-saveable-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/ui/ui-unit-desktop/1.7.1/ui-unit-desktop-1.7.1.jar
+  .m2.cache/org/jetbrains/compose/ui/ui-util-desktop/1.7.1/ui-util-desktop-1.7.1.jar
+00:04.287 DEBUG :project:compileJvm       JvmCompileTask            compile project -- main

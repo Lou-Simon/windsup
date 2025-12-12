@@ -1,0 +1,11 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:02.759 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:10.161 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:23:25 Unresolved reference 'colorFondSombre'.
+00:10.163 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:41:26 Unresolved reference 'colorFondSombre'.
+00:10.164 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:114:17 Unresolved reference 'colorFondCarte'.
+00:10.164 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:132:33 Unresolved reference 'colorBordureSelection'.
+00:10.165 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:133:35 Unresolved reference 'colorGris'.
+00:10.165 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:157:25 Unresolved reference 'colorFondCarte'.
+00:10.166 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Screen.kt:151:25 No parameter with name 'colors' found.

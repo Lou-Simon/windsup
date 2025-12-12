@@ -1,0 +1,14 @@
+JetBrains Amper version 0.9.1 (7164273, 2025-11-28)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:03.204 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:11.544 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:115:33 Overload resolution ambiguity between candidates:
+fun CartePrevision(prevision: Prevision, isSelected: Boolean, onClick: () -> Unit): Unit
+fun CartePrevision(prevision: Prevision, isSelected: Boolean, onClick: () -> Unit): Unit
+00:11.548 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:126:33 Overload resolution ambiguity between candidates:
+fun CartePrevision(prevision: Prevision, isSelected: Boolean, onClick: () -> Unit): Unit
+fun CartePrevision(prevision: Prevision, isSelected: Boolean, onClick: () -> Unit): Unit
+00:11.550 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:178:1 Conflicting overloads:
+fun CartePrevision(prevision: Prevision, isSelected: Boolean, onClick: () -> Unit): Unit
+00:11.551 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Vent.kt:237:1 Conflicting overloads:
+fun CartePrevision(prevision: Prevision, isSelected: Boolean, onClick: () -> Unit): Unit

@@ -1,0 +1,5 @@
+JetBrains Amper version 0.9.0 (4d1fcd0, 2025-11-24)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:03.596 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:14.878 WARN  :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Screen.kt:123:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.

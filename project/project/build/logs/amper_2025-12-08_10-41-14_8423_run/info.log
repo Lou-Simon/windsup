@@ -1,0 +1,40 @@
+JetBrains Amper version 0.9.0 (4d1fcd0, 2025-11-24)
+running on Linux 5.4.0-214-generic jvm arch amd64
+
+00:02.791 INFO  :project:compileJvm       JvmCompileTask            Compiling module 'project' for platform 'jvm'...
+00:08.702 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:63:17 No parameter with name 'isSelected' found.
+00:08.704 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:64:17 No parameter with name 'onSelect' found.
+00:08.705 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:65:17 No parameter with name 'topRounded' found.
+00:08.705 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:66:17 No parameter with name 'bottomRounded' found.
+00:08.706 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:84:1 Function 'CarteSelectionLieu' must have a body.
+00:08.707 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:87:13 An explicit type is required on a value parameter.
+00:08.708 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:88:13 An explicit type is required on a value parameter.
+00:08.709 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:91:9 Syntax error: Expecting a top level declaration.
+00:08.710 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:91:20 Syntax error: Expecting a top level declaration.
+00:08.711 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:92:13 Syntax error: Expecting a top level declaration.
+00:08.712 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:92:22 Syntax error: Expecting a top level declaration.
+00:08.716 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:92:24 Syntax error: Expecting a top level declaration.
+00:08.721 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:92:34 Syntax error: Expecting a top level declaration.
+00:08.722 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:93:13 Syntax error: Expecting a top level declaration.
+00:08.723 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:93:21 Syntax error: Expecting a top level declaration.
+00:08.725 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:93:23 Syntax error: Expecting a top level declaration.
+00:08.726 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:93:23 Function declaration must have a name.
+00:08.726 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:93:25 Unresolved reference 'onSelect'.
+00:08.727 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:93:37 Syntax error: Expecting a top level declaration.
+00:08.728 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:94:13 Syntax error: Expecting a top level declaration.
+00:08.729 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:94:20 Syntax error: Expecting a top level declaration.
+00:08.730 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:94:22 Syntax error: Expecting a top level declaration.
+00:08.731 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:94:41 Syntax error: Expecting a top level declaration.
+00:08.732 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:94:42 Syntax error: Expecting a top level declaration.
+00:08.732 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:94:48 Syntax error: Expecting a top level declaration.
+00:08.733 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:95:17 Syntax error: Expecting a top level declaration.
+00:08.734 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:95:31 Syntax error: Expecting a top level declaration.
+00:08.735 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:95:33 Syntax error: Expecting a top level declaration.
+00:08.736 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:95:54 Syntax error: Expecting a top level declaration.
+00:08.736 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:96:17 Syntax error: Expecting a top level declaration.
+00:08.737 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:96:33 Syntax error: Expecting a top level declaration.
+00:08.738 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:96:35 Syntax error: Expecting a top level declaration.
+00:08.739 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:97:13 Syntax error: Expecting a top level declaration.
+00:08.740 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:98:9 Syntax error: Expecting a top level declaration.
+00:08.741 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:99:5 Syntax error: Expecting a top level declaration.
+00:08.742 ERROR :project:compileJvm       KotlinBuildToolsApiKt     file:///home/datek/Bureau/M1/IHM/project/project/src/Reglages.kt:100:1 Syntax error: Expecting a top level declaration.

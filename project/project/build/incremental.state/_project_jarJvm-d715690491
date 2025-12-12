@@ -1,0 +1,49 @@
+{
+    "codeVersion": "0.9.1",
+    "inputValues": {
+        "inputDirsDestPaths": "[., ., .]",
+        "jarConfig": "{\"mainClassFqn\":\"MainKt\"}",
+        "outputJarPath": "/home/datek/Bureau/M1/IHM/project/project/build/tasks/_project_jarJvm/project-jvm.jar"
+    },
+    "inputFiles": [
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/java-output",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/resources-output"
+    ],
+    "inputFilesState": {
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/java-output": "EMPTY DIR",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/AppColors.class": "size 5887 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/AppState.class": "size 5794 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ComposableSingletons$MainKt$lambda$-1618970650$1$1$1.class": "size 1323 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ComposableSingletons$MainKt$lambda$-1618970650$1.class": "size 5554 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ComposableSingletons$MainKt$lambda$436015572$1.class": "size 2589 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ComposableSingletons$MainKt.class": "size 2074 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/Database.class": "size 8817 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/DonneesMeteo.class": "size 3798 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/Ecran.class": "size 1556 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/Lieu.class": "size 4136 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/META-INF/main.kotlin_module": "size 66 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/MainKt.class": "size 788 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/Prevision.class": "size 5834 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/PrevisionHoraire.class": "size 2433 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ReglagesKt.class": "size 103116 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ScreenKt$Screen$1$WhenMappings.class": "size 657 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ScreenKt$Screen$1.class": "size 22164 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/ScreenKt.class": "size 28850 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/UniteTemperature.class": "size 2879 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/UniteVague.class": "size 2843 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/UniteVent.class": "size 2837 mtime 2025-12-12T06:55:40.506968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/VentKt$EcranVent$1$1$1$1$1$1$1$1.class": "size 3398 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/VentKt$EcranVent$1$1$1$1$1$1.class": "size 16620 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/kotlin-output/VentKt.class": "size 78343 mtime 2025-12-12T06:55:40.510968649Z",
+        "/home/datek/Bureau/M1/IHM/project/project/build/artifacts/CompiledJvmClassesArtifact/projectjvm/resources-output": "EMPTY DIR"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "/home/datek/Bureau/M1/IHM/project/project/build/tasks/_project_jarJvm/project-jvm.jar"
+    ],
+    "outputFilesState": {
+        "/home/datek/Bureau/M1/IHM/project/project/build/tasks/_project_jarJvm/project-jvm.jar": "size 121913 mtime 2025-12-12T06:55:40.63896865Z mode 436 owner datek group datek"
+    },
+    "excludedOutputFiles": []
+}
